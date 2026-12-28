@@ -2,13 +2,12 @@
 <html lang="th">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Sweet Bloom Bakery</title>
 
 <style>
 * {
     box-sizing: border-box;
-    <link rel="stylesheet" href="style.css">
 }
 
 body {
@@ -25,6 +24,7 @@ header {
     align-items: center;
     justify-content: space-between;
     flex-wrap: wrap;
+    gap: 15px;
 }
 
 .logo {
@@ -36,15 +36,19 @@ header {
 nav a {
     color: #754054;
     text-decoration: none;
-    margin: 10px;
+    margin: 8px;
     font-weight: bold;
+}
+
+nav a:hover {
+    color: #d45583;
 }
 
 .hero {
     min-height: 380px;
     background:
-    linear-gradient(90deg, #fff0f5dd, #fff0f533),
-    url('https://images.unsplash.com/photo-1509440159596-0249088772ff?w=1600');
+        linear-gradient(90deg, #fff0f5ee, #fff0f544),
+        url('https://images.unsplash.com/photo-1509440159596-0249088772ff?w=1600');
     background-size: cover;
     background-position: center;
     display: flex;
@@ -55,7 +59,7 @@ nav a {
 }
 
 .hero h1 {
-    font-size: 45px;
+    font-size: 42px;
     color: #a83f66;
     margin: 10px 0;
 }
@@ -65,7 +69,7 @@ nav a {
 }
 
 .btn {
-    background: #d96b93;
+    background: #c44e7b;
     color: white;
     padding: 12px 25px;
     border-radius: 25px;
@@ -83,8 +87,7 @@ nav a {
 
 .grid {
     display: grid;
-    grid-template-columns: repeat(auto-fit,
-    minmax(200px, 1fr));
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
     gap: 20px;
 }
 
@@ -93,7 +96,7 @@ nav a {
     border-radius: 18px;
     overflow: hidden;
     box-shadow: 0 4px 12px #eacbd4;
-    padding-bottom: 20px;
+    padding-bottom: 15px;
 }
 
 .card img {
@@ -103,7 +106,7 @@ nav a {
 }
 
 .price {
-    color: #d45583;
+    color: #c44e7b;
     font-size: 20px;
     font-weight: bold;
 }
@@ -112,6 +115,17 @@ footer {
     background: #f8c8d5;
     text-align: center;
     padding: 20px;
+}
+
+@media (max-width: 600px) {
+    header {
+        justify-content: center;
+        text-align: center;
+    }
+
+    .hero h1 {
+        font-size: 32px;
+    }
 }
 </style>
 </head>
@@ -139,25 +153,25 @@ footer {
     <div class="grid">
 
         <div class="card">
-            <img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?w=600">
+            <img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?w=600" alt="เค้กช็อกโกแลต">
             <h3>เค้กช็อกโกแลต</h3>
             <p class="price">89 บาท</p>
         </div>
 
         <div class="card">
-            <img src="https://images.unsplash.com/photo-1488477181946-6428a0291777?w=600">
+            <img src="https://images.unsplash.com/photo-1488477181946-6428a0291777?w=600" alt="สตรอว์เบอร์รีครีม">
             <h3>สตรอว์เบอร์รีครีม</h3>
             <p class="price">69 บาท</p>
         </div>
 
         <div class="card">
-            <img src="https://images.unsplash.com/photo-1551024506-0bccd828d307?w=600">
+            <img src="https://images.unsplash.com/photo-1551024506-0bccd828d307?w=600" alt="โดนัท">
             <h3>โดนัท</h3>
             <p class="price">35 บาท</p>
         </div>
 
         <div class="card">
-            <img src="https://images.unsplash.com/photo-1555507036-ab1f4038808a?w=600">
+            <img src="https://images.unsplash.com/photo-1555507036-ab1f4038808a?w=600" alt="ครัวซองต์">
             <h3>ครัวซองต์</h3>
             <p class="price">45 บาท</p>
         </div>
