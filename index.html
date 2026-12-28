@@ -2,187 +2,86 @@
 <html lang="th">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Sweet Bloom Bakery</title>
-
-<style>
-* {
-    box-sizing: border-box;
-}
-
-body {
-    margin: 0;
-    font-family: Arial, sans-serif;
-    background: #fff5f7;
-    color: #68454f;
-    <p>ขอบคุณที่แวะมาร้าน Sweet Bloom Bakery</p>
-}
-
-header {
-    background: #f8c8d5;
-    padding: 20px 8%;
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    flex-wrap: wrap;
-    gap: 15px;
-}
-
-.logo {
-    font-size: 26px;
-    font-weight: bold;
-    color: #a84468;
-}
-
-nav a {
-    color: #754054;
-    text-decoration: none;
-    margin: 8px;
-    font-weight: bold;
-}
-
-nav a:hover {
-    color: #d45583;
-}
-
-.hero {
-    min-height: 380px;
-    background:
-        linear-gradient(90deg, #fff0f5ee, #fff0f544),
-        url('https://images.unsplash.com/photo-1509440159596-0249088772ff?w=1600');
-    background-size: cover;
-    background-position: center;
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    align-items: flex-start;
-    padding: 40px 8%;
-}
-
-.hero h1 {
-    font-size: 42px;
-    color: #a83f66;
-    margin: 10px 0;
-}
-
-.hero p {
-    font-size: 20px;
-}
-
-.btn {
-    background: #c44e7b;
-    color: white;
-    padding: 12px 25px;
-    border-radius: 25px;
-    text-decoration: none;
-}
-
-.products {
-    padding: 35px 8%;
-    text-align: center;
-}
-
-.products h2 {
-    color: #a84468;
-}
-
-.grid {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
-    gap: 20px;
-}
-
-.card {
-    background: white;
-    border-radius: 18px;
-    overflow: hidden;
-    box-shadow: 0 4px 12px #eacbd4;
-    padding-bottom: 15px;
-}
-
-.card img {
-    width: 100%;
-    height: 200px;
-    object-fit: cover;
-}
-
-.price {
-    color: #c44e7b;
-    font-size: 20px;
-    font-weight: bold;
-}
-
-footer {
-    background: #f8c8d5;
-    text-align: center;
-    padding: 20px;
-}
-
-@media (max-width: 600px) {
-    header {
-        justify-content: center;
-        text-align: center;
-    }
-
-    .hero h1 {
-        font-size: 32px;
-    }
-}
-</style>
+<link rel="stylesheet" href="style.css">
 </head>
-
 <body>
 
-<header>
-    <div class="logo">🧁 Sweet Bloom Bakery</div>
-    <nav>
-        <a href="index.html">หน้าแรก</a>
-        <a href="product.html">สินค้า</a>
-        <a href="reviews.html">รีวิว</a>
-    </nav>
+<div class="sparkles" aria-hidden="true">
+  <span>✦</span><span>♡</span><span>✧</span>
+  <span>🌸</span><span>✦</span><span>♡</span>
+</div>
+
+<header class="navbar">
+  <a class="logo" href="index.html">🧁 Sweet Bloom</a>
+  <nav>
+    <a class="active" href="index.html">หน้าแรก</a>
+    <a href="product.html">สินค้า</a>
+    <a href="reviews.html">รีวิว</a>
+  </nav>
 </header>
 
-<section class="hero">
-    <h1>Sweet Bloom Bakery</h1>
-    <p>ยินดีต้อนรับสู่ร้าน Sweet Bloom Bakery</p>
-    <p>ร้านเบเกอรี่แสนหวาน อบสดใหม่ทุกวัน</p>
-    <a class="btn" href="#products">ดูสินค้า</a>
-</section>
-
-<section class="products" id="products">
-    <h2>🍰 เมนูแนะนำ</h2>
-
-    <div class="grid">
-
-        <div class="card">
-            <img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?w=600" alt="เค้กช็อกโกแลต">
-            <h3>เค้กช็อกโกแลต</h3>
-            <p class="price">89 บาท</p>
-        </div>
-
-        <div class="card">
-            <img src="https://images.unsplash.com/photo-1488477181946-6428a0291777?w=600" alt="สตรอว์เบอร์รีครีม">
-            <h3>สตรอว์เบอร์รีครีม</h3>
-            <p class="price">69 บาท</p>
-        </div>
-
-        <div class="card">
-            <img src="https://images.unsplash.com/photo-1551024506-0bccd828d307?w=600" alt="โดนัท">
-            <h3>โดนัท</h3>
-            <p class="price">35 บาท</p>
-        </div>
-
-        <div class="card">
-            <img src="https://images.unsplash.com/photo-1555507036-ab1f4038808a?w=600" alt="ครัวซองต์">
-            <h3>ครัวซองต์</h3>
-            <p class="price">45 บาท</p>
-        </div>
-
+<main>
+  <section class="hero">
+    <div class="hero-text">
+      <div class="tag">✨ Welcome to our bakery</div>
+      <h1>Sweet Bloom<br><span>Bakery</span></h1>
+      <p>เติมความหวานให้ทุกวัน กับขนมอบแสนอร่อย
+      ที่ตั้งใจทำในทุกชิ้น 💗</p>
+      <a class="btn" href="product.html">เลือกดูขนม →</a>
     </div>
-</section>
+
+    <div class="hero-art">
+      <div class="photo-ring">
+        <img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?w=900"
+             alt="เค้กช็อกโกแลต">
+      </div>
+      <div class="floating-label">🍰 Fresh & Sweet</div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="section-heading">
+      <span>✦ OUR SPECIALS ✦</span>
+      <h2>เมนูแนะนำ</h2>
+      <p>ขนมหวานที่ใครมาก็ต้องลอง</p>
+    </div>
+
+    <div class="cards">
+      <article class="card">
+        <img src="https://images.unsplash.com/photo-1571115764595-644a1f56a55c?w=600"
+             alt="เค้ก">
+        <div class="card-body">
+          <h3>Chocolate Cake</h3>
+          <p>เค้กช็อกโกแลตเนื้อนุ่ม หอมเข้มข้น</p>
+        </div>
+      </article>
+
+      <article class="card">
+        <img src="https://images.unsplash.com/photo-1551024506-0bccd828d307?w=600"
+             alt="โดนัท">
+        <div class="card-body">
+          <h3>Sweet Donut</h3>
+          <p>โดนัทหวานละมุน สีสันน่ารัก</p>
+        </div>
+      </article>
+
+      <article class="card">
+        <img src="https://images.unsplash.com/photo-1488477181946-6428a0291777?w=600"
+             alt="ขนมสตรอว์เบอร์รี">
+        <div class="card-body">
+          <h3>Berry Dessert</h3>
+          <p>ของหวานสดชื่น รสชาติละมุน</p>
+        </div>
+      </article>
+    </div>
+  </section>
+</main>
 
 <footer>
-    © 2026 Sweet Bloom Bakery
+  🧁 Sweet Bloom Bakery<br>
+  Made with love 💗
 </footer>
 
 </body>
